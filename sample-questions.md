@@ -1,6 +1,6 @@
 # CTFL Sample Questions with Answers
 
-20 worked practice questions for the **ISTQB Certified Tester Foundation Level (CTFL) (CTFL)** exam. Try each one before you open the answer.
+20 worked practice questions for the **ISTQB Certified Tester Foundation Level (CTFL)** exam. Try each one before you open the answer.
 
 For many more, with the same explanation on every option, use the [CTFL practice questions](https://www.savemycert.com/practice/istqb-certified-tester-foundation-level/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide) on SaveMyCert.
 
@@ -764,7 +764,7 @@ For many more, with the same explanation on every option, use the [CTFL practice
 
 **A test team needs one tool to keep requirements, test cases and defects linked so it can trace each requirement to its test results. Which category of test tool BEST fits?** Choose one.
 
-- **a.** Management tools
+- **a.** Test management tools
 - **b.** DevOps tools
 - **c.** Test design and implementation tools
 - **d.** Collaboration tools
@@ -774,14 +774,14 @@ For many more, with the same explanation on every option, use the [CTFL practice
 
 **Answer: a**
 
-- **a** ✅ Management tools increase test process efficiency by facilitating management of the SDLC, requirements, tests, defects and configuration, which includes traceability between them.
+- **a** ✅ Test management tools increase test process efficiency by facilitating management of the SDLC, requirements, tests, defects and configuration, which includes traceability between them.
 - **b** ❌ DevOps tools support the delivery pipeline, workflow tracking, automated builds and CI/CD, not the management of requirements, tests and defects.
 - **c** ❌ These tools generate test cases, test data and test procedures; keeping requirements, tests and defects linked is a management function.
 - **d** ❌ Collaboration tools facilitate communication between people; they do not manage requirements, tests and defects and the traceability between them.
 
-**The concept.** Management tools facilitate management of the SDLC, requirements, tests, defects and configuration.
+**The concept.** Test management tools facilitate management of the SDLC, requirements, tests, defects and configuration.
 
-**Why this is correct.** Linking requirements, test cases and defects is management of test artefacts, which the CTFL syllabus assigns to management tools. Collaboration tools help people communicate, test design tools create tests and data, and DevOps tools run the delivery pipeline; none of them is the category that manages and traces these artefacts.
+**Why this is correct.** Linking requirements, test cases and defects is management of test artefacts, which the CTFL syllabus assigns to test management tools. Collaboration tools help people communicate, test design tools create tests and data, and DevOps tools run the delivery pipeline; none of them is the category that manages and traces these artefacts.
 
 **How to reason it out**
 
@@ -789,7 +789,7 @@ For many more, with the same explanation on every option, use the [CTFL practice
 2. Recall which category manages SDLC artefacts, requirements, tests, defects and configuration.
 3. Rule out categories that create tests, run pipelines or support communication.
 
-> **Exam tip:** Requirements, tests, defects and configuration under control: management tools.
+> **Exam tip:** Requirements, tests, defects and configuration under control: test management tools.
 
 </details>
 

@@ -1,6 +1,6 @@
 # CTFL Study Guide: ISTQB Certified Tester Foundation Level (CTFL)
 
-A free, open study guide for the **ISTQB Certified Tester Foundation Level (CTFL) (CTFL)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **ISTQB Certified Tester Foundation Level (CTFL)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
 
 Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/istqb-certified-tester-foundation-level/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/istqb-certified-tester-foundation-level/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide).
 
@@ -212,7 +212,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
   <br>0.1 syllabus section 6.1. Learning objectives: FL-6.1.1 (K2) Explain how different types of test tools support testing.
   - 📖 Lesson: [ISTQB CTFL Tool Support for Testing: Test Tool Categories Explained](https://www.savemycert.com/revision/istqb-certified-tester-foundation-level/istqb-ctfl-test-tools-tool-support-for-testing/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide)
   - Must know: Test tools support and facilitate test activities; the syllabus categories are examples, not a closed list.
-  - Must know: Management tools increase test process efficiency by managing the SDLC, requirements, tests, defects and configuration, including traceability and version control of testware.
+  - Must know: Test management tools increase test process efficiency by managing the SDLC, requirements, tests, defects and configuration, including traceability and version control of testware.
 - [ ] **Benefits and Risks of Test Automation**
   <br>0.1 syllabus section 6.2. Learning objectives: FL-6.2.1 (K1) Recall the benefits and risks of test automation.
   - 📖 Lesson: [ISTQB CTFL Benefits and Risks of Test Automation](https://www.savemycert.com/revision/istqb-certified-tester-foundation-level/istqb-ctfl-test-automation-benefits-risks/?utm_source=github&utm_medium=readme&utm_campaign=ctfl-study-guide)
